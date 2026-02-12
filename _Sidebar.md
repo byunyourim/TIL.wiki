@@ -6,7 +6,7 @@
 ---
 
 <details open>
-<summary><h3>🪙 1. Overview</h3></summary>
+<summary><h4>🪙 1. Overview</h4></summary>
 
 - [Overview](./Overview)
 - [System Architecture](./System-Architecture)
@@ -18,7 +18,7 @@
 ---
 
 <details open>
-<summary><h3>🪙 2. Architecture Flow</h3></summary>
+<summary><h4>🪙 2. Architecture Flow</h4></summary>
 
 - [Hexagonal Architecture](./Hexagonal-Architecture)
 - [Layer Structure](./Layer-Structure)
@@ -30,7 +30,7 @@
 ---
 
 <details open>
-<summary><h3>🪙 3. Git Rules</h3></summary>
+<summary><h4>🪙 3. Git Rules</h4></summary>
 
 - [Branch Strategy](./Git-Branch-Strategy)
 - [Commit & PR Convention](./Commit-PR-Convention)
