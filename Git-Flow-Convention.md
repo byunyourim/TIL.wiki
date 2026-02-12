@@ -29,38 +29,22 @@ feature/{issueNumber}
 
 ---
 # 작업 흐름
-개발 흐름
-main 최신 pull
-새 브랜치 생성
-기능 개발
-PR 생성
-리뷰 통과
-squash merge → main
+1. 이슈 생성
+2. 브랜치 생성
+3. 커밋 & 푸시
+4. PR 생성
+5. 리뷰 및 승인
+6. merge
 
 
-
+---
 # 머지 
-✅ Squash Merge 권장
-이유:
-커밋 히스토리 깔끔
-feature 브랜치 중간 커밋 정리
-릴리즈 로그 관리 쉬움
-main 히스토리는 이런 식으로 유지:
+Squash Merge 권장
+- 커밋 히스토리 깔끔
+- feature 브랜치 중간 커밋 정리
 
 
-
-# PR 규칙
-PR에는 반드시:
-What (무엇을 변경했는지)
-Why (왜 필요한지)
-How to test (검증 방법)
-Risk (영향 범위)
-작은 PR 권장:
-200~400줄 이내
-기능 하나당 PR 하나
-
-
-
+---
 # 커밋 규칙
 ### 형식
 ```
@@ -75,5 +59,14 @@ refactor(domain): centralize status transitions
 ```
 
 
-
+---
 # 주의
+### 1. 푸시 전 커밋 정리
+- 한 이슈/한 작업에서 커밋이 여러 개 쌓였으면 푸시 전에 가능한 한 커밋을 합쳐서(squash) 올린다.
+- 단, 협업 중인 브랜치(다른 사람이 이미 pull한 브랜치)에 대해 force push로 히스토리를 바꾸는 행위는 금지한다.
+
+### 2. 다른 사람이 먼저 develop에 머지한 경우 작업 이어가기
+- 작업 중 다른 사람이 develop에 머지했다면, 내 feature 브랜치를 계속 작업하기 전에 최신 develop을 동기화한다.
+
+### 3. 
+
