@@ -29,14 +29,14 @@ main
 - 직접 push 금지
 - PR을 통해서만 병합
 
----
+<br>
 
 ### 🟡 develop
 - feature 브랜치가 병합되는 통합 브랜치
 - 다음 릴리즈 준비 상태
 - 직접 기능 개발 금지
 
----
+<br>
 
 ### 🔵 feature
 - 반드시 **develop**에서 분기
