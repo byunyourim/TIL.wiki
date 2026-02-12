@@ -3,7 +3,7 @@
 ---
 
 <details>
-<summary><h3>🪙 Overview</h3></summary>
+<summary> 🪙 Overview </summary>
 
 - [프로젝트 개요](./Overview)
 - [시스템 구성도](./System-Architecture)
