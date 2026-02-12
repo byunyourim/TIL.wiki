@@ -1,9 +1,9 @@
-# 📚 StableCoinBC Adapter Wiki
+# 🪙 StableCoinBC Adapter Wiki
 
 ---
 
 <details>
-<summary><strong>1. Overview</strong></summary>
+<summary> ### <strong>1. Overview</strong></summary>
 
 - [프로젝트 개요](./Overview)
 - [시스템 구성도](./System-Architecture)
