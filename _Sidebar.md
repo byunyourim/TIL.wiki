@@ -4,20 +4,21 @@
 
 ### 📖 Overview
 - [Project Overview](./Overview)
-- [System Architecture](./System-Architecture)
-- [System Flow](./System-Flow)
+- [System Scope & Responsibility](./System-Scope)
+- [Tech Stack](./Tech-Stack)
 
 ---
 
 ### ⚙️ Architecture
-- [Hexagonal Architecture](./Hexagonal-Architecture)
-- [Layer Structure](./Layer-Structure)
-- [Request Flow](./Request-Flow)
+- [Overall Architecture](./Overall-Architecture)
+- [Deposit Flow](./Deposit-Flow)
+- [Payment Flow](./Payment-Flow)
+- [Withdrawal Flow](./Withdrawal-Flow)
 
 ---
 
 ### 🌿 Git Rules
 - [Branch Strategy](./Git-Branch-Strategy)
-- [Commit Convention](./Commit-Convention)
-- [Rebase Rule](./Rebase-Rule)
+- [Commit & PR Convention](./Commit-PR-Convention)
+- [Rebase & Sync Guide](./Rebase-Sync-Guide)
 - [Merge Policy](./Merge-Policy)
