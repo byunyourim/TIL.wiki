@@ -1,40 +1,29 @@
 # 📚 StableCoinBC Adapter Wiki
 
-> 이 위키는 StableCoinBC Adapter의 아키텍처/흐름/운영 규칙을 정리한다.  
-> 처음 보는 사람은 **Overview → Architecture Flow → Git Rules** 순서로 읽는 것을 권장한다.
-
 ---
 
-<details open>
-<summary><h4>🪙 1. Overview</h4></summary>
+### 🪙 OVERVIEW
+> 시스템 전반 개요 및 흐름 설명
 
-- [Overview](./Overview)
+- [Project Overview](./Overview)
 - [System Architecture](./System-Architecture)
 - [System Flow](./System-Flow)
-- [Environment Variables](./Environment-Variables)
-
-</details>
 
 ---
 
-<details open>
-<summary><h4>🪙 2. Architecture Flow</h4></summary>
+### 🪙 ARCHITECTURE FLOW
+> 레이어 구조 및 요청 처리 흐름
 
 - [Hexagonal Architecture](./Hexagonal-Architecture)
 - [Layer Structure](./Layer-Structure)
 - [Request Flow](./Request-Flow)
-- [Sequence Diagram](./Sequence-Diagram)
-
-</details>
 
 ---
 
-<details open>
-<summary><h4>🪙 3. Git Rules</h4></summary>
+### 🪙 GIT RULES
+> 브랜치 전략 및 협업 규칙
 
 - [Branch Strategy](./Git-Branch-Strategy)
-- [Commit & PR Convention](./Commit-PR-Convention)
-- [Rebase & Sync Rule](./Rebase-Sync-Rule)
+- [Commit Convention](./Commit-Convention)
+- [Rebase Rule](./Rebase-Rule)
 - [Merge Policy](./Merge-Policy)
-
-</details>
